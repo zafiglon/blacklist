@@ -1,3 +1,4 @@
+nftset=/tlauncher.org/4#inet#fw4#vpn_domains
 nftset=/agents.ton.org/4#inet#fw4#vpn_domains
 nftset=/analytics.ton.org/4#inet#fw4#vpn_domains
 nftset=/answers.ton.org/4#inet#fw4#vpn_domains
