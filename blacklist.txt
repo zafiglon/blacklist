@@ -1,3 +1,4 @@
+nftset=/terabox.com/4#inet#fw4#vpn_domains
 nftset=/spotifycdn.com/4#inet#fw4#vpn_domains
 nftset=/scdn.co/4#inet#fw4#vpn_domains
 nftset=/spotifycdn.net/4#inet#fw4#vpn_domains
